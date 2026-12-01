@@ -1,0 +1,118 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global safety net: deny everything by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidUserPrefs(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'displayName',
+          'favorites',
+          'appliedWallpaperId',
+          'downloadsCount',
+          'autoShuffleEnabled',
+          'shuffleSchedule',
+          'eveningReminder',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'displayName',
+          'photoURL',
+          'favorites',
+          'appliedWallpaperId',
+          'downloadsCount',
+          'autoShuffleEnabled',
+          'shuffleSchedule',
+          'eveningReminder',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.uid is string &&
+        data.uid == request.auth.uid &&
+        data.uid == userId &&
+        data.displayName is string &&
+        data.displayName.size() >= 1 &&
+        data.displayName.size() <= 100 &&
+        (!('photoURL' in data) || (data.photoURL is string && data.photoURL.size() <= 500)) &&
+        data.favorites is list &&
+        data.favorites.size() <= 50 &&
+        (data.favorites.size() == 0 || data.favorites[0] is string) &&
+        data.appliedWallpaperId is string &&
+        data.appliedWallpaperId.size() >= 1 &&
+        data.appliedWallpaperId.size() <= 100 &&
+        data.appliedWallpaperId.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.downloadsCount is int &&
+        data.downloadsCount >= 0 &&
+        data.downloadsCount <= 1000000 &&
+        data.autoShuffleEnabled is bool &&
+        data.shuffleSchedule is string &&
+        data.shuffleSchedule in ['hourly', 'sunrise-sunset', 'daily-8pm'] &&
+        data.eveningReminder is bool &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isVerified() && isOwner(userId) && isValidId(userId);
+      allow list: if false;
+
+      allow create: if isVerified() &&
+        isOwner(userId) &&
+        isValidId(userId) &&
+        isValidUserPrefs(incoming(), userId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isVerified() &&
+        isOwner(userId) &&
+        isValidId(userId) &&
+        isValidUserPrefs(incoming(), userId) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName',
+          'photoURL',
+          'favorites',
+          'appliedWallpaperId',
+          'downloadsCount',
+          'autoShuffleEnabled',
+          'shuffleSchedule',
+          'eveningReminder',
+          'updatedAt'
+        ]);
+
+      allow delete: if isVerified() && isOwner(userId) && isValidId(userId);
+    }
+  }
+}

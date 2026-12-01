@@ -1,0 +1,6 @@
+{
+  "name": "Pixora",
+  "description": "Curated pastel, kawaii, and cozy aesthetic mobile wallpapers for your screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

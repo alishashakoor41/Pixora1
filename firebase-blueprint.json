@@ -1,0 +1,84 @@
+{
+  "entities": {
+    "UserPreferences": {
+      "title": "UserPreferences",
+      "description": "Stores a signed-in user's Pixora saved loves, active wallpaper selection, and auto-shuffle preferences.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name shown in the Pixora greeting and profile.",
+          "maxLength": 100
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "Optional profile avatar URL.",
+          "maxLength": 500
+        },
+        "favorites": {
+          "type": "array",
+          "description": "List of loved wallpaper IDs (max 50)."
+        },
+        "appliedWallpaperId": {
+          "type": "string",
+          "description": "Currently active wallpaper ID on the user's screen.",
+          "maxLength": 100,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "downloadsCount": {
+          "type": "number",
+          "description": "Count of wallpapers downloaded by the user."
+        },
+        "autoShuffleEnabled": {
+          "type": "boolean",
+          "description": "Whether automatic wallpaper shuffling is enabled."
+        },
+        "shuffleSchedule": {
+          "type": "string",
+          "description": "Selected auto-shuffle cadence.",
+          "enum": ["hourly", "sunrise-sunset", "daily-8pm"]
+        },
+        "eveningReminder": {
+          "type": "boolean",
+          "description": "Whether the 8 PM daily sweet pick notification is enabled."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile preferences were created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest preference update."
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "favorites",
+        "appliedWallpaperId",
+        "downloadsCount",
+        "autoShuffleEnabled",
+        "shuffleSchedule",
+        "eveningReminder",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserPreferences"
+      },
+      "description": "Per-user Pixora wallpaper preferences and favorites, strictly private to the owning user."
+    }
+  }
+}

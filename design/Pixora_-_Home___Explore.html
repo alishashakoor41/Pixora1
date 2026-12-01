@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700&amp;family=Quicksand:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed-dim": "#ffb2be", "primary-fixed": "#ffd9de", "secondary-container": "#d3c3ff", "on-surface-variant": "#534345", "background": "#fff8f4", "tertiary-fixed": "#acf0db", "on-primary-container": "#7a3242", "on-primary": "#ffffff", "tertiary-fixed-dim": "#91d4bf", "on-secondary-fixed": "#1f1243", "secondary-fixed-dim": "#cdbef9", "inverse-on-surface": "#f7efe9", "surface-container-lowest": "#ffffff", "on-primary-fixed": "#3e0315", "surface": "#fff8f4", "on-secondary-container": "#5b4e82", "secondary": "#63568b", "on-tertiary-fixed": "#002019", "on-tertiary": "#ffffff", "tertiary": "#256958", "primary": "#934656", "on-secondary": "#ffffff", "on-error-container": "#93000a", "surface-container-highest": "#e9e1db", "on-tertiary-container": "#055444", "inverse-surface": "#33302c", "on-surface": "#1e1b18", "error": "#ba1a1a", "surface-container": "#f4ece6", "on-error": "#ffffff", "outline": "#867275", "surface-container-high": "#efe7e1", "tertiary-container": "#85c7b3", "on-tertiary-fixed-variant": "#005141", "surface-bright": "#fff8f4", "surface-variant": "#e9e1db", "surface-dim": "#e0d9d3", "inverse-primary": "#ffb2be", "on-background": "#1e1b18", "on-primary-fixed-variant": "#762f3f", "surface-tint": "#934656", "outline-variant": "#d8c1c3", "on-secondary-fixed-variant": "#4b3f71", "surface-container-low": "#faf2ec", "primary-container": "#ff9eaf", "error-container": "#ffdad6", "secondary-fixed": "#e8ddff" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "gutter-sm": "0.75rem", "space-xl": "2rem", "space-md": "0.875rem", "margin-sm": "1rem", "space-xs": "0.25rem", "margin": "1.25rem", "space-sm": "0.5rem", "space-lg": "1.25rem", "gutter": "1rem" }, "fontFamily": { "display-lg-mobile": ["Quicksand"], "body-sm": ["Nunito Sans"], "headline-lg": ["Quicksand"], "body-lg": ["Nunito Sans"], "headline-md": ["Quicksand"], "headline-sm": ["Quicksand"], "display-lg": ["Quicksand"], "label-lg": ["Quicksand"], "label-sm": ["Quicksand"], "label-md": ["Quicksand"], "body-md": ["Nunito Sans"] }, "fontSize": { "display-lg-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "500" }], "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["38px", { "lineHeight": "46px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "700" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fff8f4;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_8px_24px_-4px_rgba(220,195,205,0.25)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Pixora Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDekiJk0qg5kL6fLSvOdV3Kq6PZabnj66be7ra0pKo080z69ZoiAnSjQMx2OYP0TmhjIQpAWHDkGhRzPBEPAIjmQQUtjBFc932B9WsRKExdwGN1urM0kSO0nVahraxSEtURDz764UJlVnFqytI-erknGegZpV2iDH0WCRaowFlxqyT35PK_5EC0EEIr5bpIID8qVRVLPq1TSl9ViUKeWrg7wxATRfhf_OW7GPSvCJ8"/><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">Pixora</span><span class="material-symbols-outlined text-primary-container text-[18px] select-none">auto_awesome</span></div></div><div class="flex items-center gap-space-sm"><span class="font-label-md text-label-md text-on-surface-variant hidden sm:inline">Explore</span><button aria-label="Profile" class="relative flex items-center justify-center p-0.5 rounded-full ring-2 ring-primary-container/40 focus:outline-none focus:ring-primary"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqEtPMxj9kbNGlJFkr-SjLBt1wnoflw4mi-QMBIlx5JwUR9zZ_ug3DCja8wKMO6rJCRMVr9iMV6_Z5t3z8ILmM8Ic7uEuIcEswng6LtqkIqLER-cRzZ2ufiuzWW7JpkI_JBnKV_duaa6T-_InuFmf43cMZ1KzbLZnZWtrHQ7h6jhU36pGoKNmm5rFqW99aUfcyzys6s_sOc9eEs0wSUNh9JdFaJoVnNrXtP6xkM3M"/><span class="absolute -top-0.5 -right-0.5 w-3 h-3 bg-primary rounded-full ring-2 ring-surface flex items-center justify-center"><span class="w-1.5 h-1.5 bg-surface-container-lowest rounded-full"></span></span></button></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface px-margin"><div class="flex flex-col w-full gap-space-lg pb-6">
+<!-- Greeting & Mood Introduction -->
+<div class="flex flex-col gap-space-xs pt-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<h2 class="font-headline-md text-headline-md text-on-surface">Sweet Day, Ayla!</h2>
+<span class="inline-block animate-bounce text-primary text-lg">✨</span>
+</div>
+<div class="flex items-center gap-1 bg-tertiary-container/30 text-on-tertiary-container px-2.5 py-1 rounded-full shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-sm text-label-sm">Active 8 PM</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Pick a dreamy vibe for your screen today~ 🌸</p>
+</div>
+<!-- Search & Quick Filter Capsule -->
+<div class="flex flex-col gap-space-sm">
+<div class="relative flex items-center w-full bg-surface-container-lowest/90 backdrop-blur-md rounded-full shadow-[0_4px_16px_rgba(220,195,205,0.25)] p-1.5">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 ml-0.5">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full bg-transparent border-0 outline-none px-3 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60" placeholder="Search cute wallpapers, vibes, colors..." type="text"/>
+<div class="flex items-center gap-1 pr-1 shrink-0">
+<button aria-label="Voice Search" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[19px]">mic</span>
+</button>
+<button aria-label="Filters" class="w-8 h-8 rounded-full bg-secondary-fixed/50 text-on-secondary-container flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Mood Filter Chips (Horizontal Scroll) -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 -mx-margin px-margin">
+<button class="shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md shadow-[0_2px_8px_rgba(255,158,175,0.35)] active:scale-95 transition-all">
+<span class="text-sm">✨</span>
+<span>Daily Picks</span>
+</button>
+<button class="shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="text-sm">🐰</span>
+<span>Fluffy Kawaii</span>
+</button>
+<button class="shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="text-sm">🌙</span>
+<span>Dreamy Sky</span>
+</button>
+<button class="shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="text-sm">🍵</span>
+<span>Cozy Lo-Fi</span>
+</button>
+<button class="shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="text-sm">🍬</span>
+<span>3D Pastel</span>
+</button>
+<button class="shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="text-sm">🎀</span>
+<span>Pink Aesthetic</span>
+</button>
+</div>
+</div>
+<!-- Today's Sweet Pick (Hero Spotlight) -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">hotel_class</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Today's Sweet Pick</h3>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold bg-primary-fixed/50 px-2 py-0.5 rounded-full">Curated Daily</span>
+</div>
+<!-- Hero Card Container -->
+<div class="relative w-full rounded-3xl overflow-hidden shadow-[0_12px_32px_rgba(220,195,205,0.4)] aspect-[16/11]">
+<img alt="Lavender Starlight Haven vertical wallpaper" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAMfntIBgd00lakSBTosgptp4dyWbj0XhKYyiaPT2jQwxVJNNBEKHYhCG_sjRqnuCx9AtRslZnQXEBwmqS5P41Enqd0cL_8gzq_q78nNW8i67RfRXxlU2ipufQXBw-zAXdwUMMeLGB7wnPN7peuhUeul5X5zIDwXMhpeVsblvV4M3hBT3BwruevKYTyJ7G9G6HofhoSK3dnsugiIcHR5GU5JN0a2-s_BXPCseyDck"/>
+<!-- Gradient Scrim -->
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-inverse-surface/20 to-transparent"></div>
+<!-- Top Overlay Badges -->
+<div class="absolute top-3.5 inset-x-3.5 flex items-center justify-between">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1 rounded-full shadow-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">arrow_back_ios_new</span>
+<span class="font-label-sm text-label-sm font-bold">Wall of the Day</span>
+</div>
+<button aria-label="Add to favorites" class="w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-primary shadow-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<!-- Bottom Card Content -->
+<div class="absolute bottom-3.5 inset-x-3.5 flex items-end justify-between gap-2">
+<div class="flex flex-col text-inverse-on-surface">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="font-label-sm text-label-sm text-primary-fixed bg-on-primary-fixed/40 px-2 py-0.5 rounded-full backdrop-blur-sm">@cloudydream</span>
+<span class="font-label-sm text-label-sm text-primary-fixed flex items-center">
+<span class="material-symbols-outlined text-[14px] text-primary-fixed mr-0.5">star</span> 5.0
+            </span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-surface font-bold leading-tight drop-shadow-sm">Lavender Starlight Haven</h4>
+</div>
+<button class="shrink-0 flex items-center gap-1.5 bg-primary text-on-primary px-4 py-2 rounded-full font-label-md text-label-md shadow-[0_4px_14px_rgba(147,70,86,0.4)] active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span>Preview</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Color Palette Mood Bar -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-3.5 rounded-3xl shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">palette</span>
+<span class="font-label-lg text-label-lg text-on-surface">Filter by Palette Vibe</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tap a color mood</span>
+</div>
+<div class="flex items-center justify-between pt-1 px-1">
+<button aria-label="Blush Pink mood" class="flex flex-col items-center gap-1 group active:scale-90 transition-transform">
+<span class="w-10 h-10 rounded-full bg-[#ffb2be] shadow-inner flex items-center justify-center text-on-primary-container group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">check</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Blush</span>
+</button>
+<button aria-label="Pastel Lavender mood" class="flex flex-col items-center gap-1 group active:scale-90 transition-transform">
+<span class="w-10 h-10 rounded-full bg-[#d3c3ff] shadow-inner flex items-center justify-center text-on-secondary-container group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">check</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lavender</span>
+</button>
+<button aria-label="Peach Glow mood" class="flex flex-col items-center gap-1 group active:scale-90 transition-transform">
+<span class="w-10 h-10 rounded-full bg-[#ffd9b8] shadow-inner flex items-center justify-center text-on-surface-variant group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">check</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Peach</span>
+</button>
+<button aria-label="Matcha Mint mood" class="flex flex-col items-center gap-1 group active:scale-90 transition-transform">
+<span class="w-10 h-10 rounded-full bg-[#acf0db] shadow-inner flex items-center justify-center text-on-tertiary-fixed-variant group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">check</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Matcha</span>
+</button>
+<button aria-label="Sky Dew mood" class="flex flex-col items-center gap-1 group active:scale-90 transition-transform">
+<span class="w-10 h-10 rounded-full bg-[#cbe3ff] shadow-inner flex items-center justify-center text-on-surface-variant group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">check</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sky</span>
+</button>
+</div>
+</div>
+<!-- Trending Cuties (Horizontal Card Carousel) -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-1.5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Trending Cuties 💖</h3>
+</div>
+<a class="font-label-md text-label-md text-primary font-bold hover:underline flex items-center gap-0.5" href="#">
+        See all (148)
+        <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Carousel Row -->
+<div class="flex items-stretch gap-3.5 overflow-x-auto no-scrollbar -mx-margin px-margin py-1">
+<!-- Card 1 -->
+<div class="shrink-0 w-44 rounded-2xl overflow-hidden bg-surface-container-low shadow-[0_8px_20px_rgba(220,195,205,0.3)] flex flex-col group">
+<div class="relative w-full aspect-[9/13] overflow-hidden">
+<img alt="Strawberry Bunny Nap vertical wallpaper" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPxOrRfA9O9GOEqQvIWehq2BokCMzzDjd_TGnI1Z6sLH68Xr7N-sXyUKCHoZ9Zk-vvdlyLYaFv9l4k_4YJ_hC9MMW-uk-jOBri-kk6qmS7UHXgeSqXpO9B5gL8Dx2GgE0gWX4LFGVD2pa6o_nGTVjJ6XhPsWnv4dNRVDgqkEzjhtIYIecj6AHVjnWXX1uEqrWOX7xx32cgV8Umx09CY6sCSc9g_V6WcFpH3klpgAw"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-container-lowest/85 backdrop-blur-md px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-primary font-bold">🐰 Kawaii Animals</span>
+</div>
+<button aria-label="Favorite Bunny" class="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+<div class="absolute bottom-2 right-2 bg-on-surface/50 backdrop-blur-sm px-2 py-0.5 rounded-full flex items-center gap-0.5 text-surface">
+<span class="material-symbols-outlined text-[12px] text-amber-300">star</span>
+<span class="font-label-sm text-label-sm">4.9</span>
+</div>
+</div>
+<div class="p-2.5 flex flex-col justify-between flex-1 gap-1">
+<span class="font-label-md text-label-md text-on-surface truncate font-bold">Strawberry Bunny Nap</span>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px] text-primary">favorite</span> 12k
+            </span>
+<button aria-label="Quick apply" class="p-1 rounded-full bg-primary-fixed/60 text-on-primary-fixed hover:bg-primary-fixed active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[15px]">done_all</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="shrink-0 w-44 rounded-2xl overflow-hidden bg-surface-container-low shadow-[0_8px_20px_rgba(220,195,205,0.3)] flex flex-col group">
+<div class="relative w-full aspect-[9/13] overflow-hidden">
+<img alt="Marshmallow Rainbow vertical wallpaper" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZBKRGj2P66Rkzp-dcrzcB-xzvhbQ0TBTbMvGRVVQfzh8_uO5VHxINn9TohecIPLUfLRRbg7PlZPD4BMNlrAbJm4AeuLfWdO7CqGToU1KPrRuDaJt5FwXhi8xbscInpuZncMtZ4IWz6oYBgkq6V1ppU4dLJiVf8qSyHFv51ppVvZFvD1a90HV0WVxib8kuwegEJKtQj9FmgO3pZZig7cgLjToSnP3lVLl4-0Hvako"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-container-lowest/85 backdrop-blur-md px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold">🍬 3D Clay</span>
+</div>
+<button aria-label="Favorite Marshmallow" class="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+<div class="absolute bottom-2 right-2 bg-on-surface/50 backdrop-blur-sm px-2 py-0.5 rounded-full flex items-center gap-0.5 text-surface">
+<span class="material-symbols-outlined text-[12px] text-amber-300">star</span>
+<span class="font-label-sm text-label-sm">4.8</span>
+</div>
+</div>
+<div class="p-2.5 flex flex-col justify-between flex-1 gap-1">
+<span class="font-label-md text-label-md text-on-surface truncate font-bold">Marshmallow Rainbow</span>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px] text-primary">favorite</span> 9.4k
+            </span>
+<button aria-label="Quick apply" class="p-1 rounded-full bg-secondary-fixed/60 text-on-secondary-fixed hover:bg-secondary-fixed active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[15px]">done_all</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="shrink-0 w-44 rounded-2xl overflow-hidden bg-surface-container-low shadow-[0_8px_20px_rgba(220,195,205,0.3)] flex flex-col group">
+<div class="relative w-full aspect-[9/13] overflow-hidden">
+<img alt="Matcha Sunset Desk vertical wallpaper" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs-AHzsTzrWKbvDg6VBZphd9Pdw7tVRO1Oj__Qu62krMUM9wrfAA3Y9QPI-h8cfXgcGo1g4yogKHTimhzVLu1knJHv5L63zEC0_YW_lBxSxWb4vFZqxk4uoAWEgpT6awiloVOaZMVR-GcDAj_eATmWB5OTrm1kTn51Vi7qCRMuiXYxOOBbFigwagM2vY2S1YKUXgRHEgU7XeEwCflubxUC1-uG4QIBn8YUGVGECds"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-container-lowest/85 backdrop-blur-md px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-tertiary font-bold">🍵 Cozy Room</span>
+</div>
+<button aria-label="Favorite Matcha" class="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+<div class="absolute bottom-2 right-2 bg-on-surface/50 backdrop-blur-sm px-2 py-0.5 rounded-full flex items-center gap-0.5 text-surface">
+<span class="material-symbols-outlined text-[12px] text-amber-300">star</span>
+<span class="font-label-sm text-label-sm">5.0</span>
+</div>
+</div>
+<div class="p-2.5 flex flex-col justify-between flex-1 gap-1">
+<span class="font-label-md text-label-md text-on-surface truncate font-bold">Matcha Sunset Desk</span>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px] text-primary">favorite</span> 18k
+            </span>
+<button aria-label="Quick apply" class="p-1 rounded-full bg-tertiary-fixed/60 text-on-tertiary-fixed hover:bg-tertiary-fixed active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[15px]">done_all</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Fresh Drops Staggered Showcase -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-1.5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Fresh From Dreamland ☁️</h3>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">history</span>
+<span>Updated 20m ago</span>
+</div>
+</div>
+<!-- 2-Column Responsive Card Grid -->
+<div class="grid grid-cols-2 gap-3.5">
+<!-- Left Column Item -->
+<div class="flex flex-col rounded-3xl overflow-hidden bg-surface-container-low shadow-[0_8px_24px_rgba(220,195,205,0.25)] relative group">
+<div class="relative w-full aspect-[9/15] overflow-hidden">
+<img alt="Matcha Afternoon vertical wallpaper" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs-AHzsTzrWKbvDg6VBZphd9Pdw7tVRO1Oj__Qu62krMUM9wrfAA3Y9QPI-h8cfXgcGo1g4yogKHTimhzVLu1knJHv5L63zEC0_YW_lBxSxWb4vFZqxk4uoAWEgpT6awiloVOaZMVR-GcDAj_eATmWB5OTrm1kTn51Vi7qCRMuiXYxOOBbFigwagM2vY2S1YKUXgRHEgU7XeEwCflubxUC1-uG4QIBn8YUGVGECds"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute top-2.5 left-2.5 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Matcha Afternoon</span>
+</div>
+<div class="absolute bottom-2.5 inset-x-2.5 flex items-center justify-between text-surface">
+<span class="font-label-sm text-label-sm bg-on-surface/40 backdrop-blur-sm px-2 py-0.5 rounded-full">2.4k DLs</span>
+<button aria-label="Download Matcha" class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center active:scale-90 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Right Column Item -->
+<div class="flex flex-col rounded-3xl overflow-hidden bg-surface-container-low shadow-[0_8px_24px_rgba(220,195,205,0.25)] relative group">
+<div class="relative w-full aspect-[9/15] overflow-hidden">
+<img alt="Candy Droplet Sky vertical wallpaper" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZBKRGj2P66Rkzp-dcrzcB-xzvhbQ0TBTbMvGRVVQfzh8_uO5VHxINn9TohecIPLUfLRRbg7PlZPD4BMNlrAbJm4AeuLfWdO7CqGToU1KPrRuDaJt5FwXhi8xbscInpuZncMtZ4IWz6oYBgkq6V1ppU4dLJiVf8qSyHFv51ppVvZFvD1a90HV0WVxib8kuwegEJKtQj9FmgO3pZZig7cgLjToSnP3lVLl4-0Hvako"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute top-2.5 left-2.5 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Candy Droplet Sky</span>
+</div>
+<div class="absolute bottom-2.5 inset-x-2.5 flex items-center justify-between text-surface">
+<span class="font-label-sm text-label-sm bg-on-surface/40 backdrop-blur-sm px-2 py-0.5 rounded-full">4.1k DLs</span>
+<button aria-label="Download Candy Sky" class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center active:scale-90 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Discover More Wallpapers Button -->
+<div class="flex justify-center pt-2">
+<button class="flex items-center justify-center gap-2 w-full py-3.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-headline-sm text-headline-sm shadow-[0_4px_16px_rgba(220,195,205,0.3)] hover:bg-surface-container-lowest active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">bubble_chart</span>
+<span>+ Discover More Wallpapers</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  // Micro-interaction for heart favorite buttons
+  document.querySelectorAll('button[aria-label*="favorite"], button[aria-label*="Favorite"]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (icon) {
+        const isFilled = icon.style.fontVariationSettings?.includes("'FILL' 1");
+        if (isFilled) {
+          icon.style.fontVariationSettings = "'FILL' 0";
+        } else {
+          icon.style.fontVariationSettings = "'FILL' 1";
+          btn.classList.add('scale-125');
+          setTimeout(() => btn.classList.remove('scale-125'), 200);
+        }
+      }
+    });
+  });
+</script></main><div class="fixed bottom-0 inset-x-0 z-50 pointer-events-none pb-safe"><div class="px-margin mb-space-md"><nav class="pointer-events-auto mx-auto max-w-md bg-surface-container-lowest/90 backdrop-blur-2xl rounded-full shadow-[0_12px_28px_rgba(184,169,227,0.22)] shadow-[0_4px_12px_rgba(255,158,175,0.18)] p-1.5 flex items-center justify-around" data-active-classes="bg-primary-container/30 text-primary font-bold shadow-sm"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 h-12 w-16 rounded-full transition-all duration-200 active:scale-95 bg-primary-container/30 text-primary font-bold shadow-sm" data-path="explore" href="#"><span class="material-symbols-outlined text-[22px]">arrow_back_ios_new</span><span class="font-label-sm text-label-sm">Explore</span></a><a class="flex flex-col items-center justify-center gap-0.5 h-12 w-16 rounded-full text-on-surface-variant hover:text-primary transition-all duration-200 active:scale-95" data-path="moods" href="#"><span class="material-symbols-outlined text-[22px]">palette</span><span class="font-label-sm text-label-sm">Moods</span></a><a class="flex flex-col items-center justify-center gap-0.5 h-12 w-16 rounded-full text-on-surface-variant hover:text-primary transition-all duration-200 active:scale-95" data-path="auto-changer" href="#"><span class="material-symbols-outlined text-[22px]">magic_button</span><span class="font-label-sm text-label-sm">Shuffle</span></a><a class="flex flex-col items-center justify-center gap-0.5 h-12 w-16 rounded-full text-on-surface-variant hover:text-primary transition-all duration-200 active:scale-95" data-path="favorites" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="font-label-sm text-label-sm">Loves</span></a></nav></div></div></body></html>
